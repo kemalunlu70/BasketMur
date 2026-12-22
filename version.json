@@ -1,7 +1,7 @@
 {
-  "version": "5.1",
-  "versionCode": 10,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v5.1.apk",
+  "version": "5.2",
+  "versionCode": 11,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v5.2.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
-  "notes": "• 🚀 Otomatik oyun içi güncelleme & bildirim sistemi\n• 🏆 Günün Meydan Okuması (+300 Altın & +1 Kupa)\n• 🎁 Gizemli Kasa (220 Altına sürpriz Top veya Saha)\n• ⚡ Maç içi anlık şut bonusları (+25/+35/+40 Altın)\n• 📊 Kariyer İstatistikleri, 12 Başarım & 7 Günlük Ödül\n• 🌀 Bukalemun Top & 🌍 Dünya Turu dahil 24 Top + 23 Saha"
+  "notes": "• ✨ Her güncellemeden sonra neler eklendiğini anlatan \"Neler Yeni?\" ekranı eklendi!\n• 📜 Hakkında menüsünden tüm eski ve yeni sürüm notlarına istediğin zaman bakabilirsin."
 }
