@@ -1,16 +1,25 @@
 {
-  "version": "6.1",
-  "versionCode": 16,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v6.1.apk",
+  "version": "7.0",
+  "versionCode": 17,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
-  "minVersionCode": 15,
+  "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🏰 Yeni Stüdyo & Minimalist Logo: Mamure Entertainment markası ve Mamure Kalesi, Akdeniz dalgaları, güneş & muz motifli sade vektörel logo + yepyeni karizmatik açılış introsu!\n• 💨 Geliştirilmiş Rüzgar Fiziği & Görselleri: Topun havadaki kavisli falsosu, eğimli nişan çizgisi + sapma oku, rüzgarda sallanan file, canlı rüzgar akımları ve saha ortası yön göstergesi!\n• 🔊 Yenilenen Ses & Müzik Motoru: Dinamik kompresörlü, dengeli ses seviyeleriyle daha temiz ve doyurucu file, çember, sekme, buton, rüzgar efektleri ve yenilenen müzikler!\n• 🏅 Kademeli (Step-by-Step) Başarımlar: Aynı tür görevler tek kartta birleşti; ödül alınca otomatik sıradaki hedefe geçer ve Efsane (MAKS) sınırında biter!\n• 🔔 Temiz Bildirimler, Tek Kullanımlık Kod Düzeltmesi & Optimizasyon: Bildirim başlıklarından firma adı kaldırıldı, admin dışındaki tüm kodlar tek kullanımlık yapıldı ve oyun motoru optimize edildi.",
+  "notes": "• 🎓 İnteraktif 4 Adımlı Mini Rehber: v7.0'ı kuran herkes ilk açılışta sahada bizzat atış, rüzgar, taktik güç ve Trick-Shot öğrendiği +200 🪙 ödüllü rehberi alır!\n• 🎮 Ferah Lobi & 3 Kategorili Mod Seçici (13 Mod): Hikâye, Arcade ve Kapışma sekmeleri + zorluk rozeti ve tek cümle açıklamalar!\n• 👥 2 Kişilik Düello (Aynı Telefon), 🏆 8'li Eleme Turnuvası & Kupa Müzesi (Anamur/EuroCup/NBA), 🌀 Trick-Shot (Trambolin & Portal) ve 🎯 Serbest Antrenman Sahası!\n• 🎟️ Ücretsiz Mamure Pass (30 Ödül • Mamure Kalesi Topu, Günbatımı Sahası & Kraliyet Efekti) + ⚡ Lv.5 Taktik Güç Yükseltme Atölyesi!\n• 🏀 Takım Adı & Profil Unvanları + 📣 Türkçe Spiker & Tribün Flaşları + 🌧️ Ani Saha Olayları + 📸 1 Tıkla PNG Skor Kartı Paylaş + 🎧 Müzik Kilidi (Jukebox) + 🖼️ Fotoğraflı Bildirim Desteği!",
   "announcement": {
     "id": "bm_ai_muhendis_2026_1",
     "title": "🏀 BasketMur",
     "body": "Yapay zekaların dikkatine, bilgisayar mühendisleri işinizi alabilir! 🍑🍑",
-    "action": ""
+    "action": "",
+    "imageUrl": ""
+  },
+  "devChallenge": {
+    "active": true,
+    "id": "dev_v7_1",
+    "title": "Kemal: Klasik 45 Sayı",
+    "mode": "classic",
+    "target": 45,
+    "reward": 1500
   },
   "promoCodes": {
     "dikimevi": {
