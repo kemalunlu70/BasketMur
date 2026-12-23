@@ -1,14 +1,14 @@
 {
-  "version": "6.0",
-  "versionCode": 15,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v6.0.apk",
+  "version": "6.1",
+  "versionCode": 16,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v6.1.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 15,
   "forceUpdate": false,
-  "notes": "• 💣 YENİ ALAN: BOMBA CHALLENGE! Canlı bomba sayacı, sonsuz & ekstrem görevler ve her 5. görevde Mega Bomba Boss! Challenge'ı hızlı geçenlere oyun içi bildirimle önerilir.\n• 🏆 300 Bölüm Challenge Mod (30 Dünya, 30 Boss, 900 ⭐) + bölüm geçtikçe BEDAVA açılan 16 yeni Top & Saha (40 Top, 39 Saha)!\n• 🪜 Sonsuz Mod yenilendi (👑 Boss Katı & 🌟 Yıldız Fırtınası) + ⭐ 100 Level ödül sistemi + 🎨 Özel Forma & Nick Atölyesi!\n• 🔊🎵 Ayrı Ses & Müzik ayarları, ⏸️ Duraklatma, 💾 Kayıt Yedekle/Yükle, ⚡ Pil Modu, 📖 Nasıl Oynanır, yenilenen Hakkında ekranı, 🔑 yunusbabapro & erocbabapro kodları, ✅ Kullanılan Kodlar ve yepyeni ikonik logo!",
+  "notes": "• 🏰 Yeni Stüdyo & Minimalist Logo: Mamure Entertainment markası ve Mamure Kalesi, Akdeniz dalgaları, güneş & muz motifli sade vektörel logo + yepyeni karizmatik açılış introsu!\n• 💨 Geliştirilmiş Rüzgar Fiziği & Görselleri: Topun havadaki kavisli falsosu, eğimli nişan çizgisi + sapma oku, rüzgarda sallanan file, canlı rüzgar akımları ve saha ortası yön göstergesi!\n• 🔊 Yenilenen Ses & Müzik Motoru: Dinamik kompresörlü, dengeli ses seviyeleriyle daha temiz ve doyurucu file, çember, sekme, buton, rüzgar efektleri ve yenilenen müzikler!\n• 🏅 Kademeli (Step-by-Step) Başarımlar: Aynı tür görevler tek kartta birleşti; ödül alınca otomatik sıradaki hedefe geçer ve Efsane (MAKS) sınırında biter!\n• 🔔 Temiz Bildirimler, Tek Kullanımlık Kod Düzeltmesi & Optimizasyon: Bildirim başlıklarından firma adı kaldırıldı, admin dışındaki tüm kodlar tek kullanımlık yapıldı ve oyun motoru optimize edildi.",
   "announcement": {
     "id": "anamur_hosgeldin_2026_1",
-    "title": "🏀 BasketMur • Kecagrun Games",
+    "title": "🏀 BasketMur",
     "body": "Merhaba, oyunumuzu kurduğunuz için teşekkür ediyorum. Siz değerli gamer'ları Anamur'a bekliyorum! 😇🍌",
     "action": ""
   },
