@@ -12,7 +12,13 @@
     "body": "Merhaba, oyunumuzu kurduğunuz için teşekkür ediyorum. Siz değerli gamer'ları Anamur'a bekliyorum! 😇🍌",
     "action": ""
   },
-  "promoCodes": {},
+  "promoCodes": {
+    "dikimevi": {
+      "coins": 600,
+      "once": true,
+      "msg": "🎁 Dikimevi özel hediye kodu!"
+    }
+  },
   "liveEvent": {
     "active": false,
     "title": "Hafta Sonu 2x Etkinliği",
