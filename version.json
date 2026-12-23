@@ -1,13 +1,34 @@
 {
-  "version": "5.5",
-  "versionCode": 14,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v5.5.apk",
+  "version": "6.0",
+  "versionCode": 15,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v6.0.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
-  "notes": "• 🏆 YENİ MOD: 100 Bölümlük Dunk Challenge! 10 Dünya, 10 Boss, 300 Yıldız, lazer engeller, küçülen/yer değiştiren potalar ve nişansız uzman bölümleri!\n• 🪜 YENİ MOD: Sonsuz Dunk Tırmanış! Her baskette pota yepyeni konuma ışınlanır, ⭐ bonus yıldızları kap, x5 temiz kombo ile kat tırman!\n• 🎲 Rastgele Takım modu + 🔴🔵 Mersin İdman Yurdu & ⚫⚪ Mut İdman Yurdu formaları (32 Takım) + 🏅 50 Başarım!",
+  "minVersionCode": 15,
+  "forceUpdate": false,
+  "notes": "• 💣 YENİ ALAN: BOMBA CHALLENGE! Canlı bomba sayacı, sonsuz & ekstrem görevler ve her 5. görevde Mega Bomba Boss! Challenge'ı hızlı geçenlere oyun içi bildirimle önerilir.\n• 🏆 300 Bölüm Challenge Mod (30 Dünya, 30 Boss, 900 ⭐) + bölüm geçtikçe BEDAVA açılan 16 yeni Top & Saha (40 Top, 39 Saha)!\n• 🪜 Sonsuz Mod yenilendi (👑 Boss Katı & 🌟 Yıldız Fırtınası) + ⭐ 100 Level ödül sistemi + 🎨 Özel Forma & Nick Atölyesi!\n• 🔊🎵 Ayrı Ses & Müzik ayarları, ⏸️ Duraklatma, 💾 Kayıt Yedekle/Yükle, ⚡ Pil Modu, 📖 Nasıl Oynanır, yenilenen Hakkında ekranı, 🔑 yunusbabapro & erocbabapro kodları, ✅ Kullanılan Kodlar ve yepyeni ikonik logo!",
   "announcement": {
     "id": "anamur_hosgeldin_2026_1",
     "title": "🏀 BasketMur • Kecagrun Games",
     "body": "Merhaba, oyunumuzu kurduğunuz için teşekkür ediyorum. Siz değerli gamer'ları Anamur'a bekliyorum! 😇🍌",
     "action": ""
+  },
+  "promoCodes": {},
+  "liveEvent": {
+    "active": false,
+    "title": "Hafta Sonu 2x Etkinliği",
+    "coinMult": 2,
+    "xpMult": 2,
+    "endsAt": ""
+  },
+  "maintenance": {
+    "enabled": false,
+    "title": "🛠️ Bakım Duyurusu",
+    "message": "Kısa bir güncelleme yapıyoruz, birazdan tekrar dene!",
+    "allowOffline": true
+  },
+  "config": {
+    "challengeRewardMult": 1,
+    "bombaRewardMult": 1,
+    "dailyRewardMult": 1
   }
 }
