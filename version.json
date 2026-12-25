@@ -31,6 +31,11 @@
       "coins": 8500,
       "once": true,
       "msg": "Yeni güncellememizin şerefine!"
+    },
+    "anamatrix": {
+      "coins": 11000,
+      "once": true,
+      "msg": "🎁 11.000 altın hediye kodu!"
     }
   },
   "liveEvent": {
