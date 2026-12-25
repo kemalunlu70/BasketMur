@@ -31,11 +31,6 @@
       "coins": 40000,
       "once": true,
       "msg": "Yeni güncellememizin şerefine!"
-    },
-    "abdus": {
-      "coins": 20000,
-      "once": true,
-      "msg": "Güle güle kullan gardaşım"
     }
   },
   "liveEvent": {
