@@ -1,11 +1,11 @@
 {
-  "version": "7.0.2",
-  "versionCode": 19,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.2.apk",
+  "version": "7.0.3",
+  "versionCode": 20,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.3.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• ⏸️ 2 Kişilik Mod Duraklatma & Çıkış: 2 Kişilik Düello modunda sağ alttaki duraklat/çıkış butonu artık aktif!\n• 🚧 Bariyer Efektleri & Yazıları: Çarpışma mesajı sarı-turuncu '🚧 BARİYER ENGELİ!', Sonsuz Mod kat uyarısı '🚧 BARİYER ENGELLER AKTİF!' olarak yenilendi.\n• ❌ Challenge Mod Hızlı Bitiş: Kalan top sayısı kalan hedeften az kaldığında son topu beklemeden ❌ YETERSİZ TOP uyarısıyla anında yeni denemeye geçilir!",
+  "notes": "• 🌀 Trick-Shot Baştan Aşağı Yenilendi: Trambolin ve Portallar artık doğal atış yayında beliriyor, nişan çizgin üzerine geldiğinde 🎯 KİLİTLENDİ ışığıyla potaya giden sekme/portal yolunu canlı gösteriyor ve pürüzsüzce swish atıyor!\n• 🎓 İnteraktif Eğitim & ⏭️ Atla Butonu: Eğitimi istediğin an tek tıkla atlayabilirsin; atış, rüzgar, taktik güç ve Trick-Shot mekanikleri çok daha net anlatılıyor.\n• 🏷️ Yenilenen Altın Kodu Butonu: Kafa karıştıran anahtar ikonu yerine belirgin 🏷️ KOD butonu eklendi ve eski kodlar temizlendi.",
   "announcement": {
     "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
@@ -21,13 +21,7 @@
     "target": 45,
     "reward": 1500
   },
-  "promoCodes": {
-    "dikimevi": {
-      "coins": 600,
-      "once": true,
-      "msg": "🎁 Dikimevi özel hediye kodu!"
-    }
-  },
+  "promoCodes": {},
   "liveEvent": {
     "active": false,
     "title": "Hafta Sonu 2x Etkinliği",
