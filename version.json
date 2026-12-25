@@ -1,11 +1,11 @@
 {
-  "version": "7.0",
-  "versionCode": 17,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.apk",
+  "version": "7.0.1",
+  "versionCode": 18,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.1.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🎓 İnteraktif 4 Adımlı Mini Rehber: v7.0'ı kuran herkes ilk açılışta sahada bizzat atış, rüzgar, taktik güç ve Trick-Shot öğrendiği +200 🪙 ödüllü rehberi alır!\n• 🎮 Ferah Lobi & 3 Kategorili Mod Seçici (13 Mod): Hikâye, Arcade ve Kapışma sekmeleri + zorluk rozeti ve tek cümle açıklamalar!\n• 👥 2 Kişilik Düello (Aynı Telefon), 🏆 8'li Eleme Turnuvası & Kupa Müzesi (Anamur/EuroCup/NBA), 🌀 Trick-Shot (Trambolin & Portal) ve 🎯 Serbest Antrenman Sahası!\n• 🎟️ Ücretsiz Mamure Pass (30 Ödül • Mamure Kalesi Topu, Günbatımı Sahası & Kraliyet Efekti) + ⚡ Lv.5 Taktik Güç Yükseltme Atölyesi!\n• 🏀 Takım Adı & Profil Unvanları + 📣 Türkçe Spiker & Tribün Flaşları + 🌧️ Ani Saha Olayları + 📸 1 Tıkla PNG Skor Kartı Paylaş + 🎧 Müzik Kilidi (Jukebox) + 🖼️ Fotoğraflı Bildirim Desteği!",
+  "notes": "• 🚧 Yeni 3D Kayan Pota Bariyeri: Kafa karıştıran 2D lazer engeli kaldırıldı; yerine saha zeminine ray ve gölgeyle oturan, tek bakışta anlaşılan fiziksel kayan bariyer eklendi!\n• 🌀 Trick-Shot Güvenli Alanı: Topun çıkış ve nişan bölgesine minimum güvenli mesafe (deadzone) tanımlandı; trambolin ve portallar artık atışı engellemiyor.\n• ⏭️ 300 Bölüm Challenge Altınla Geçme: Bir bölümde 3 kez takılırsan yüksek altın bedeliyle o bölümü geçip devam edebilirsin!\n• 🎬 Sade Açılış İntrosu: İntrodaki 'SUNAR' yazısı kaldırıldı; yalnızca Mamure Kalesi logosu ve Mamure Entertainment yer alıyor.",
   "announcement": {
     "id": "bm_ai_muhendis_2026_1",
     "title": "🏀 BasketMur",
