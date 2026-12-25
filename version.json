@@ -7,9 +7,9 @@
   "forceUpdate": false,
   "notes": "• 🛠️ EĞİTİM DÖNGÜSÜ & TEMA GEÇİŞİ DÜZELDİ! Sıfır kurulumda \"Eğitimi Atla\" sonrası Klasik Oyna tuşu artık doğrudan Klasik Modu açar!\n• 🎵 2 YEPYENİ ÖZGÜN MATRIX BESTESİ! Kırmızı Hap (80 BPM karanlık orkestral Requiem) ve Ajan Takibi (130 BPM hızlı siber-kovalamaca) tamamen yenilendi!\n---\nDetaylar:\n• Sıfırdan kurulumda eğitimi atladıktan veya duraklatıp ana ekrana döndükten sonra aktif mod kesin olarak Klasik Moda sıfırlanır; Klasik Oyna tuşu bir daha asla eğitime dönmez.\n• Matrix ↔ Gece / Gündüz tema geçişlerinde müzik senkronu, lobi hizalaması ve rastgele takım/saha filtreleri pürüzsüzleştirildi.\n• 🕶️ KIRMIZI HAP (REQUIEM) artık 80 BPM ağır Taiko/Timpani + derin çello ostinato + kristal çan bestesine sahip; 🕶️ AJAN TAKİBİ (NOIR) ise 130 BPM yüksek tempolu Big-Beat + 16'lık asit bas kovalamaca bestesine dönüştürüldü.",
   "announcement": {
-    "id": "bm_poster_1798226557000",
+    "id": "bm_admin_1798226730598",
     "title": "🏀 BasketMur",
-    "body": "Oyunu güncellemeyi ihmal etme!",
+    "body": "Oyunu güncellemeyi ihmal etme! ANAMATRIX kodunu yaz, 11000 altın senin olsun!",
     "action": "open_code",
     "imageUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/notif/poster_1798226555010.jpg"
   },
