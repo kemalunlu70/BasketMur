@@ -1,11 +1,11 @@
 {
-  "version": "7.0.4",
-  "versionCode": 21,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.4.apk",
+  "version": "7.1",
+  "versionCode": 22,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🎨 Yenilenen Ferah Üst Menü: Lobi üst çubuğu 2 satırlı modern düzene geçirildi; seviye, takım adı, altın, kupa ve 🏷️ KOD butonları artık hiçbir ekranda iç içe girmiyor!\n• ⏭️ Belirgin Eğitimi Atla Tuşu: İnteraktif eğitimde 'Eğitimi Atla — Lobiye Geç' butonu kartın altında tam genişlikte, anında görünür hale getirildi.\n• 🪙 Challenge Bölüm Atlama Ücreti Revize Edildi: 300 bölümlük modda altınla geçme ücretleri dengeli şekilde güncellendi.\n• 🧹 Daha Sade Arayüz: Logo altı ve Hakkında ekranındaki tekrar eden Anamur yazıları temizlendi.",
+  "notes": "• ⏸️ Üst Sağ Duraklatma Tuşu: Duraklat/Menü butonu üst sağdaki ses açma-kapama butonunun yanına taşındı!\n• 🔴 Bildirim Noktaları: Görevler, Başarım sekmeleri ve Mamure Pass için tamamlanan ödül olduğunda kırmızı nokta yanar!\n• 📊 İnteraktif Kariyer & 🏆 Kupa Pop-up: Her istatistik kartına ve Kupa sayacına dokunarak detay sayfasını açabilirsin!\n• 🎨 Yeni BasketMur Logosu & Ferah Lobi: 3×2 öne çıkan modlar vitrini, yenilenen 4'lü alt menü (Instagram kaldırıldı) ve sadeleştirilmiş Hakkında ekranı!\n• 🏀 3D Perspektif & Bariyer: Canlı 3D top gölgesi, yarı saydam polikarbon kalkan, nişan çarpışma uyarısı ve dengeli bölüm atlama ücreti!",
   "announcement": {
     "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
