@@ -22,11 +22,6 @@
     "reward": 1500
   },
   "promoCodes": {
-    "kutay": {
-      "coins": 100000,
-      "once": false,
-      "msg": "🎁 Kutay özel sınırsız hediye kodu!"
-    },
     "yanmayıklar": {
       "coins": 33000,
       "once": true,
