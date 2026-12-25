@@ -1,11 +1,11 @@
 {
-  "version": "7.2.1",
-  "versionCode": 28,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.1.apk",
+  "version": "7.2.2",
+  "versionCode": 29,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.2.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🎁 MATRIX TEMASI 2 GÜN ÜCRETSİZ DENE! Tek tıkla 48 saat dene, beğenirsen 4.500 🪙 biriktirip kalıcı aç!\n• 🤖 Neo vs Sentinel Robot! Matrix savunmacısı artık kırmızı vizörlü itici roketli mekanik Sentinel Robot!\n• 🎵 Matrix'e Özel Müzik + Matrix Pass + Level Rehberi! Clubbed to Death tarzı piyano/breakbeat, +%25 Pass XP ve 10 ekstra Matrix Pass ödülü!\n---\nDetaylar:\n• Herkese 2 günlük (48 saat) ücretsiz Matrix Teması deneme hakkı eklendi; süre bittiğinde normal temaya dönülür ve 4.500 altınla kalıcı açılabilir.\n• Matrix Temasındaki blokçu artık Neo'nun aynısı değil — zırhlı, kırmızı tarayıcı vizörlü, reaktör çekirdekli ve itici roketli SENTINEL ROBOT! Neo'nun kabanı da hakim yaka ve gümüş toka ile yenilendi.\n• Matrix Temasını açtığında Clubbed to Death esintili \"🕶️ MATRIX SENFONİ\" (karanlık piyano + yaylı + breakbeat) müziği otomatik çalar.\n• Mamure Pass altın ödülleri yeni ekonomiye senkronlandı (Sv.30 +3.000 altın) ve Matrix Teması aktifken +%25 Pass XP + 10 ekstra Matrix Pass ödülü (altın & Bullet-Time) eklendi.\n• Görevler → Kariyer ekranındaki Level kartına dokununca tüm 12 prestij rütbesi ve level ödüllerini anlatan Level Rehberi açılır.\n• Ayarlar'daki tema seçici sadeleştirildi (Gece | Gündüz | Matrix).",
+  "notes": "• 🎵 Matrix Temasına 2 Yeni Müzik Daha! Artık 3 özel Matrix şarkısı arasında sorunsuz geçiş!\n• 🛡️ Güncelleme İndirici Güçlendirildi: Hafıza dolu hatalarına karşı otomatik önbellek temizliği & Türkçe uyarı!\n• 🤖 Sentinel Robot İnce Ayar: Gövde yazısı zırha tam oturacak şekilde küçültüldü!\n---\nDetaylar:\n• Matrix Temasında artık 3 özel parça çalıyor: 🕶️ MATRIX SENFONİ (varsayılan), 🕶️ ZION BREAKBEAT ve 🕶️ BULLET-TIME PULSE! Ayarlar'dan şarkı değiştirdiğinde sadece bu 3 Matrix parçası arasında sorunsuz döner.\n• Oyun içi güncelleme indirici indirme öncesi geçici dosyaları temizler, katı alan ayırma (allocate) hatasını engeller ve telefon hafızası doluysa anlaşılır Türkçe uyarı verir.\n• Sentinel Robot savunmacısının gövdesindeki \"SENTINEL\" yazısı küçültülüp zırha tam oturtuldu.",
   "announcement": {
     "id": "bm_poster_1798206894443",
     "title": "🏀 BasketMur",
