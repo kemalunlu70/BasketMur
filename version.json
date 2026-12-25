@@ -1,11 +1,11 @@
 {
-  "version": "7.2.5",
-  "versionCode": 32,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.5.apk",
+  "version": "7.3.0",
+  "versionCode": 33,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.0.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🛠️ EĞİTİM DÖNGÜSÜ & TEMA GEÇİŞİ DÜZELDİ! Sıfır kurulumda \"Eğitimi Atla\" sonrası Klasik Oyna tuşu artık doğrudan Klasik Modu açar!\n• 🎵 2 YEPYENİ ÖZGÜN MATRIX BESTESİ! Kırmızı Hap (80 BPM karanlık orkestral Requiem) ve Ajan Takibi (130 BPM hızlı siber-kovalamaca) tamamen yenilendi!\n---\nDetaylar:\n• Sıfırdan kurulumda eğitimi atladıktan veya duraklatıp ana ekrana döndükten sonra aktif mod kesin olarak Klasik Moda sıfırlanır; Klasik Oyna tuşu bir daha asla eğitime dönmez.\n• Matrix ↔ Gece / Gündüz tema geçişlerinde müzik senkronu, lobi hizalaması ve rastgele takım/saha filtreleri pürüzsüzleştirildi.\n• 🕶️ KIRMIZI HAP (REQUIEM) artık 80 BPM ağır Taiko/Timpani + derin çello ostinato + kristal çan bestesine sahip; 🕶️ AJAN TAKİBİ (NOIR) ise 130 BPM yüksek tempolu Big-Beat + 16'lık asit bas kovalamaca bestesine dönüştürüldü.",
+  "notes": "• 🤖 3 YENİ OYUN MODU: Zion Savunması (5 Dalga Matrix Boss), 3 Sayı Yarışması (Money Ball!) ve Aynısını At (M-A-M-U-R-E)!\n• 🔴🔵 KIRMIZI / MAVİ HAP & KOD GÖRÜŞÜ: Matrix maç ortası hap seçimi, 3 Swish'te Glitch Fever ve karakter pasifleri!\n• 🌦️ SAHAYA ÖZEL FİZİK & ŞUTÖR KARNESİ: Uzay'da düşük yerçekimi, Kış'ta buzlu panya ve maç sonu şut analizi!\n---\nDetaylar:\n• 🤖 Zion Savunması: Sentinel Drone sürüleri, Ajan Smith klon savunması ve Mimar'ın hareketli potasına karşı 5 dalgalık Boss sınavı! 5. dalgayı geçenler '🕶️ The One (Seçilmiş)' unvanını açar.\n• 🔴🔵 Kırmızı Hap / Mavi Hap: Matrix maçlarında orta safhada tek seferlik risk/ödül seçimi (Kırmızı: 12 sn 2x puan + Drone riski, Mavi: 2 dev çember + garanti +120 🪙).\n• ⚡ Kod Görüşü (Glitch Fever) & Karakter Pasifleri: Matrix'te 3 üst üste Swish ile 6 sn 3x puan + nişan kilidi! Neo (+1.5 sn Bullet-Time), Trinity (+%15 cam & +1 puan), Morpheus (-%25 rüzgar), Ajan Smith (+%18 blok & +20 🪙).\n• 🎯 3 Sayı Yarışması: 5 istasyon × 5 top (60 sn), Money Ball topları +2 puan (maks. 34 puan)!\n• 🐴 Aynısını At (M-A-M-U-R-E): 1P (Yapay Zeka) veya 2P (Aynı Telefon) görev atışı kapışması!\n• 🌦️ Sahaya Özel Fizik & 📊 Şutör Karnesi: Uzay/Sualtı'nda düşük yerçekimi, Kış/Buzul'da buzlu cam panya, Tokyo/Orman/Yıldırım'da dinamik rüzgar (Ayarlar'dan kapatılabilir) + maç sonu bölge/Swish analizi.\n• ⚖️ Play Store Uyum Hazırlığı: Gerçek lig ve kulüp isimleri özgün isimlere geçirildi (Matrix isimleri korundu) + güncelleme ekranına kurulum rehberi eklendi.",
   "announcement": {
     "id": "bm_admin_1798226730598",
     "title": "🏀 BasketMur",
