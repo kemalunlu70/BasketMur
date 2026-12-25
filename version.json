@@ -7,11 +7,11 @@
   "forceUpdate": false,
   "notes": "• 🛡️ Açılış ve arka plan siyah ekran sorunu tamamen çözüldü!\n• 🎯 Nişan çizgisi daha sade ve ferah oldu!\n• 📋 Güncelleme notları artık kısa ve öz!\n---\nDetaylar:\n• v7.1.3 açılışındaki başlangıç hatası (TDZ) ve arka plandan dönüşte oluşan siyah ekran hatası tamamen düzeltildi; canlı açılış testiyle doğrulandı.\n• Nişan çizgisi 12 kademeli yumuşak nokta, temiz hedef halkası ve pota altından ayrılmış rüzgar göstergesiyle yenilendi.\n• Sürüm notlarına 'İlgilisine (Tüm Detaylar)' butonu eklendi.",
   "announcement": {
-    "id": "",
-    "title": "",
-    "body": "",
+    "id": "bm_admin_1798198987919",
+    "title": "🏀 BasketMur",
+    "body": "Yeni güncelleme yayında! Hemen güncelle, \"update\" kodunu gir, 40.000 altını kap!",
     "action": "",
-    "imageUrl": ""
+    "imageUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/notif/img_1798198985598.jpg"
   },
   "devChallenge": {
     "active": true,
