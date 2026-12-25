@@ -1,11 +1,11 @@
 {
-  "version": "7.1",
-  "versionCode": 22,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.apk",
+  "version": "7.1.1",
+  "versionCode": 23,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.1.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• ⏸️ Üst Sağ Duraklatma Tuşu: Duraklat/Menü butonu üst sağdaki ses açma-kapama butonunun yanına taşındı!\n• 🔴 Bildirim Noktaları: Görevler, Başarım sekmeleri ve Mamure Pass için tamamlanan ödül olduğunda kırmızı nokta yanar!\n• 📊 İnteraktif Kariyer & 🏆 Kupa Pop-up: Her istatistik kartına ve Kupa sayacına dokunarak detay sayfasını açabilirsin!\n• 🎨 Yeni BasketMur Logosu & Ferah Lobi: 3×2 öne çıkan modlar vitrini, yenilenen 4'lü alt menü (Instagram kaldırıldı) ve sadeleştirilmiş Hakkında ekranı!\n• 🏀 3D Perspektif & Bariyer: Canlı 3D top gölgesi, yarı saydam polikarbon kalkan, nişan çarpışma uyarısı ve dengeli bölüm atlama ücreti!",
+  "notes": "• 🥅 YENİ: 24 Pota Modeli! Klasik, Bukalemun, Neon, Altın, Retro Ahşap, Sokak Kafes, Buzul, Alev, Siber, Galaksi ve 5 Challenge ödüllü pota mağazada!\n• 🎨 Modern Üst Bar & Uygulama İkonu, Yeni Spor Fontu (Outfit + Chakra Petch) ve Tam Simetrik 6'lı Alt Güç Barı!\n• 🏟️ Yenilenen Arena & Tribünler + Gündüz Modu Düzeltmesi: Katmanlı stadyum tribünleri, VIP localar, dijital tabela ve kusursuz gündüz kontrastı!\n• ⏱️ Sonsuz Kombo Rush: 14s şut saati! Basket +3.4s & x5 kombo, kaçırırsan -2.0s ile Klasik Moddan tamamen farklı hızlı tempo!\n• 🎁 Yeni İçerik (+4 Takım, +4 Top, +4 Saha), Gizemli Kasa Boşa Harcama Koruması, Ayrı 🎒 Koleksiyon İkonu ve Büyük FPS Optimizasyonu!",
   "announcement": {
     "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
