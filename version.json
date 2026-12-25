@@ -26,6 +26,11 @@
       "coins": 33000,
       "once": true,
       "msg": "🎁 Yanmayıklar özel hediye kodu!"
+    },
+    "deneme": {
+      "coins": 9999,
+      "once": true,
+      "msg": "Aferin oc"
     }
   },
   "liveEvent": {
