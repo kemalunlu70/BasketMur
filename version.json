@@ -7,11 +7,11 @@
   "forceUpdate": false,
   "notes": "• 🛠️ EĞİTİM DÖNGÜSÜ & TEMA GEÇİŞİ DÜZELDİ! Sıfır kurulumda \"Eğitimi Atla\" sonrası Klasik Oyna tuşu artık doğrudan Klasik Modu açar!\n• 🎵 2 YEPYENİ ÖZGÜN MATRIX BESTESİ! Kırmızı Hap (80 BPM karanlık orkestral Requiem) ve Ajan Takibi (130 BPM hızlı siber-kovalamaca) tamamen yenilendi!\n• 🕶️ ÖZEL MATRIX KOD SİSTEMİ! Hediye kodu ekranında altın eklemeden tüm içeriği ve Matrix Modunu anında açan özel kod sistemi eklendi!\n---\nDetaylar:\n• Sıfırdan kurulumda eğitimi atladıktan veya duraklatıp ana ekrana döndükten sonra aktif mod kesin olarak Klasik Moda sıfırlanır; Klasik Oyna tuşu bir daha asla eğitime dönmez.\n• Matrix ↔ Gece / Gündüz tema geçişlerinde müzik senkronu, lobi hizalaması ve rastgele takım/saha filtreleri pürüzsüzleştirildi.\n• 🕶️ KIRMIZI HAP (REQUIEM) artık 80 BPM ağır Taiko/Timpani + derin çello ostinato + kristal çan bestesine sahip; 🕶️ AJAN TAKİBİ (NOIR) ise 130 BPM yüksek tempolu Big-Beat + 16'lık asit bas kovalamaca bestesine dönüştürüldü.\n• Hediye Kodu ekranına özel tam kilit açma kodu desteği eklendi (altın bakiyesine dokunmadan tüm potalar, toplar, sahalar, takımlar, efektler, güçler ve 300 bölüm).",
   "announcement": {
-    "id": "bm_poster_1798206894443",
+    "id": "bm_poster_1798226557000",
     "title": "🏀 BasketMur",
-    "body": "Yeni güncelleme yayında! Hemen güncelle, \"update\" kodunu gir, 40.000 altını kap!",
+    "body": "Oyunu güncellemeyi ihmal etme!",
     "action": "open_code",
-    "imageUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/notif/poster_1798206892406.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/notif/poster_1798226555010.jpg"
   },
   "devChallenge": {
     "active": true,
