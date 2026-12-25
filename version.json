@@ -21,7 +21,13 @@
     "target": 45,
     "reward": 1500
   },
-  "promoCodes": {},
+  "promoCodes": {
+    "kutay": {
+      "coins": 100000,
+      "once": true,
+      "msg": "🎁 Kutay özel hediye kodu!"
+    }
+  },
   "liveEvent": {
     "active": false,
     "title": "Hafta Sonu 2x Etkinliği",
