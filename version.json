@@ -1,11 +1,11 @@
 {
-  "version": "7.1.4",
-  "versionCode": 26,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.4.apk",
+  "version": "7.2",
+  "versionCode": 27,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🛡️ Açılış ve arka plan siyah ekran sorunu tamamen çözüldü!\n• 🎯 Nişan çizgisi daha sade ve ferah oldu!\n• 📋 Güncelleme notları artık kısa ve öz!\n---\nDetaylar:\n• v7.1.3 açılışındaki başlangıç hatası (TDZ) ve arka plandan dönüşte oluşan siyah ekran hatası tamamen düzeltildi; canlı açılış testiyle doğrulandı.\n• Nişan çizgisi 12 kademeli yumuşak nokta, temiz hedef halkası ve pota altından ayrılmış rüzgar göstergesiyle yenilendi.\n• Sürüm notlarına 'İlgilisine (Tüm Detaylar)' butonu eklendi.",
+  "notes": "• 🕶️ YENİ MATRIX TEMASI: Neo, Matrix Topu, Dijital Pota, The Construct Sahası & Bullet-Time özel gücü!\n• ⚖️ Dengeli Altın & Mağaza Ekonomisi: Ödüller, fiyatlar ve Şans Çarkı baştan dengelendi!\n• 📦 Daha Sorunsuz Güncelleme: Kurulum sonrası tek dokunuşla \"Aç\" ve anında devam bildirimi!\n---\nDetaylar:\n• Ayarlar veya Mağaza'dan 1.800 altınla açılan Matrix Teması tüm oyunu (arayüz, dijital kod yağmuru, LED tabela, Agent Smith savunmacı) Matrix konseptine çevirir.\n• Matrix Temasını aldığında Neo (siyah kaban + gözlük), Matrix Kod Topu, Matrix Dijital Pota, The Construct Arena, Matrix Kod Yağmuru Efekti ve her maç 1 ücretsiz haklı Bullet-Time gücü (0.25x yavaşlatma + mıknatıs + 2x skor/altın) otomatik açılır.\n• Matrix öğeleri Gece/Gündüz modlarında Mağaza'da görünür ancak yalnızca Matrix Teması aktifken seçilebilir.\n• Tüm mağaza fiyatları (takım, top, pota, saha, efekt, güç yükseltme), Gizemli Kasa (850 altın), Özel Forma (1.400 altın), Şans Çarkı (300 altın / 1.200 büyük ödül), günlük ödüller ve maç kazançları oynayarak keyifle ilerleyecek şekilde dengelendi.\n• Güncelleme kurulumu artık yerel \"Yüklendi → Aç\" penceresini ve kurulum bittiğinde tek dokunuşla oyuna döndüren bildirimi destekler.",
   "announcement": {
     "id": "bm_poster_1798206894443",
     "title": "🏀 BasketMur",
