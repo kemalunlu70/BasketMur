@@ -24,8 +24,8 @@
   "promoCodes": {
     "kutay": {
       "coins": 100000,
-      "once": true,
-      "msg": "🎁 Kutay özel hediye kodu!"
+      "once": false,
+      "msg": "🎁 Kutay özel sınırsız hediye kodu!"
     }
   },
   "liveEvent": {
