@@ -1,11 +1,11 @@
 {
-  "version": "7.1.1",
-  "versionCode": 23,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.1.apk",
+  "version": "7.1.2",
+  "versionCode": 24,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.2.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🥅 YENİ: 24 Pota Modeli! Klasik, Bukalemun, Neon, Altın, Retro Ahşap, Sokak Kafes, Buzul, Alev, Siber, Galaksi ve 5 Challenge ödüllü pota mağazada!\n• 🎨 Modern Üst Bar & Uygulama İkonu, Yeni Spor Fontu (Outfit + Chakra Petch) ve Tam Simetrik 6'lı Alt Güç Barı!\n• 🏟️ Yenilenen Arena & Tribünler + Gündüz Modu Düzeltmesi: Katmanlı stadyum tribünleri, VIP localar, dijital tabela ve kusursuz gündüz kontrastı!\n• ⏱️ Sonsuz Kombo Rush: 14s şut saati! Basket +3.4s & x5 kombo, kaçırırsan -2.0s ile Klasik Moddan tamamen farklı hızlı tempo!\n• 🎁 Yeni İçerik (+4 Takım, +4 Top, +4 Saha), Gizemli Kasa Boşa Harcama Koruması, Ayrı 🎒 Koleksiyon İkonu ve Büyük FPS Optimizasyonu!",
+  "notes": "• 🏀 Pota Ekran Sınırı: Hareketli ve ışınlanan potalar üst tabelasıyla birlikte tüm ekranlarda güvenli sınırda kalır!\n• 🧍 Ferah Ana Ekran Vitrini: Oyuncu ve top sol sahada, seçili pota sağ sahada ayrıldı — artık üst üste binmiyor!\n• 🔧 Lobi Sonsuz Titreme & Takılı Alev Düzeltmesi: Maçtan ana ekrana dönüldüğünde ekran sarsıntısı ve alev efekti anında sıfırlanır!\n• ☀️ Gündüz Modu Kamera Şeridi & Kontrast: Kamera çentiği/durum çubuğu gündüz modunda otomatik açık renge geçer; görev rozetleri ve metinler netleşti!\n• ✨ Daha Ferah Lobi & Oyun İçi HUD: Kart boşlukları dengelendi, sol durum çubuğundaki metin çakışması giderildi!",
   "announcement": {
     "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
