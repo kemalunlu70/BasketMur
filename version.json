@@ -22,11 +22,6 @@
     "reward": 1500
   },
   "promoCodes": {
-    "yanmayıklar": {
-      "coins": 33000,
-      "once": true,
-      "msg": "🎁 GÖTÜNÜZE SOKUN YARRAKLAR AHAHAHAA"
-    },
     "anamatrix": {
       "coins": 11000,
       "once": true,
