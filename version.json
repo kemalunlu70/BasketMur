@@ -34,11 +34,11 @@
     }
   },
   "liveEvent": {
-    "active": false,
+    "active": true,
     "title": "Hafta Sonu 2x Etkinliği",
     "coinMult": 2,
     "xpMult": 2,
-    "endsAt": ""
+    "endsAt": "2026-12-27"
   },
   "maintenance": {
     "enabled": false,
