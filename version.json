@@ -1,11 +1,11 @@
 {
-  "version": "7.0.3",
-  "versionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.3.apk",
+  "version": "7.0.4",
+  "versionCode": 21,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.4.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🌀 Trick-Shot Baştan Aşağı Yenilendi: Trambolin ve Portallar artık doğal atış yayında beliriyor, nişan çizgin üzerine geldiğinde 🎯 KİLİTLENDİ ışığıyla potaya giden sekme/portal yolunu canlı gösteriyor ve pürüzsüzce swish atıyor!\n• 🎓 İnteraktif Eğitim & ⏭️ Atla Butonu: Eğitimi istediğin an tek tıkla atlayabilirsin; atış, rüzgar, taktik güç ve Trick-Shot mekanikleri çok daha net anlatılıyor.\n• 🏷️ Yenilenen Altın Kodu Butonu: Kafa karıştıran anahtar ikonu yerine belirgin 🏷️ KOD butonu eklendi ve eski kodlar temizlendi.",
+  "notes": "• 🎨 Yenilenen Ferah Üst Menü: Lobi üst çubuğu 2 satırlı modern düzene geçirildi; seviye, takım adı, altın, kupa ve 🏷️ KOD butonları artık hiçbir ekranda iç içe girmiyor!\n• ⏭️ Belirgin Eğitimi Atla Tuşu: İnteraktif eğitimde 'Eğitimi Atla — Lobiye Geç' butonu kartın altında tam genişlikte, anında görünür hale getirildi.\n• 🪙 Challenge Bölüm Atlama Ücreti Revize Edildi: 300 bölümlük modda altınla geçme ücretleri dengeli şekilde güncellendi.\n• 🧹 Daha Sade Arayüz: Logo altı ve Hakkında ekranındaki tekrar eden Anamur yazıları temizlendi.",
   "announcement": {
     "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
