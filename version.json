@@ -46,7 +46,7 @@
     "endsAt": "2026-12-27"
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "title": "🛠️ Bakım Duyurusu",
     "message": "Kısa bir güncelleme yapıyoruz, birazdan tekrar dene!",
     "allowOffline": true
