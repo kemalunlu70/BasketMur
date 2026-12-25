@@ -1,11 +1,11 @@
 {
-  "version": "7.2.2",
-  "versionCode": 29,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.2.apk",
+  "version": "7.2.3",
+  "versionCode": 30,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.3.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🎵 Matrix Temasına 2 Yeni Müzik Daha! Artık 3 özel Matrix şarkısı arasında sorunsuz geçiş!\n• 🛡️ Güncelleme İndirici Güçlendirildi: Hafıza dolu hatalarına karşı otomatik önbellek temizliği & Türkçe uyarı!\n• 🤖 Sentinel Robot İnce Ayar: Gövde yazısı zırha tam oturacak şekilde küçültüldü!\n---\nDetaylar:\n• Matrix Temasında artık 3 özel parça çalıyor: 🕶️ MATRIX SENFONİ (varsayılan), 🕶️ ZION BREAKBEAT ve 🕶️ BULLET-TIME PULSE! Ayarlar'dan şarkı değiştirdiğinde sadece bu 3 Matrix parçası arasında sorunsuz döner.\n• Oyun içi güncelleme indirici indirme öncesi geçici dosyaları temizler, katı alan ayırma (allocate) hatasını engeller ve telefon hafızası doluysa anlaşılır Türkçe uyarı verir.\n• Sentinel Robot savunmacısının gövdesindeki \"SENTINEL\" yazısı küçültülüp zırha tam oturtuldu.",
+  "notes": "• 🎁 MATRIX TEMASI TAM 7 GÜN ÜCRETSİZ! Tek tıkla dene, istediğin zaman Ayarlar → Tema'dan kapat!\n• 🧥 Trinity, Morpheus, Ajan Smith + Kırmızı/Mavi Hap Topu, Zion Potası, Uçan Drone Bariyerler, Matrix Ses Efektleri & Özel Matrix Uygulama İkonu!\n• 🛡️ Tüm İndirme & Kurulum Hataları Artık Net Türkçe Açıklamalarla!\n---\nDetaylar:\n• Matrix Teması ücretsiz deneme süresi 7 güne (168 saat) çıkarıldı; güncellemeyi kuran herkese tek tıkla Matrix'i açan tanıtım penceresi ve lobide hatırlatıcı eklendi.\n• Matrix Mağazasına özel karakterler ve içerikler eklendi: Trinity (parlak siyah deri tulum), Morpheus (bordo yelek & yuvarlak gözlük), Ajan Smith (gri takım elbise & kulaklık), 💊 Kırmızı/Mavi Hap Topu, ⚡ Zion Reaktör Potası, 🤖 Zion Savunma Üssü ve ⚡ Dijital Glitch Efekti!\n• Matrix Modunda kayan bariyerler artık havada süzülen kırmızı tarayıcı gözlü uçan Sentinel Drone robotları!\n• Matrix Moduna özel siber ses efektleri (şut, file, çember, blok, Bullet-Time, buton & altın) eklendi.\n• Matrix Teması aktif edildiğinde telefonundaki BasketMur uygulama ikonu da özel neon yeşil Matrix ikonuna dönüşür.\n• Hafıza dolu, internet kesintisi, zaman aşımı, SSL/saat ve Android kurulum hatalarının tamamı anlaşılır Türkçe açıklamalarla yenilendi.",
   "announcement": {
     "id": "bm_poster_1798206894443",
     "title": "🏀 BasketMur",
