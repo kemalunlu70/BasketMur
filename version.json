@@ -1,11 +1,11 @@
 {
-  "version": "7.2",
-  "versionCode": 27,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.apk",
+  "version": "7.2.1",
+  "versionCode": 28,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.1.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🕶️ YENİ MATRIX TEMASI: Neo, Matrix Topu, Dijital Pota, The Construct Sahası & Bullet-Time özel gücü!\n• ⚖️ Dengeli Altın & Mağaza Ekonomisi: Ödüller, fiyatlar ve Şans Çarkı baştan dengelendi!\n• 📦 Daha Sorunsuz Güncelleme: Kurulum sonrası tek dokunuşla \"Aç\" ve anında devam bildirimi!\n---\nDetaylar:\n• Ayarlar veya Mağaza'dan 1.800 altınla açılan Matrix Teması tüm oyunu (arayüz, dijital kod yağmuru, LED tabela, Agent Smith savunmacı) Matrix konseptine çevirir.\n• Matrix Temasını aldığında Neo (siyah kaban + gözlük), Matrix Kod Topu, Matrix Dijital Pota, The Construct Arena, Matrix Kod Yağmuru Efekti ve her maç 1 ücretsiz haklı Bullet-Time gücü (0.25x yavaşlatma + mıknatıs + 2x skor/altın) otomatik açılır.\n• Matrix öğeleri Gece/Gündüz modlarında Mağaza'da görünür ancak yalnızca Matrix Teması aktifken seçilebilir.\n• Tüm mağaza fiyatları (takım, top, pota, saha, efekt, güç yükseltme), Gizemli Kasa (850 altın), Özel Forma (1.400 altın), Şans Çarkı (300 altın / 1.200 büyük ödül), günlük ödüller ve maç kazançları oynayarak keyifle ilerleyecek şekilde dengelendi.\n• Güncelleme kurulumu artık yerel \"Yüklendi → Aç\" penceresini ve kurulum bittiğinde tek dokunuşla oyuna döndüren bildirimi destekler.",
+  "notes": "• 🎁 MATRIX TEMASI 2 GÜN ÜCRETSİZ DENE! Tek tıkla 48 saat dene, beğenirsen 4.500 🪙 biriktirip kalıcı aç!\n• 🤖 Neo vs Sentinel Robot! Matrix savunmacısı artık kırmızı vizörlü itici roketli mekanik Sentinel Robot!\n• 🎵 Matrix'e Özel Müzik + Matrix Pass + Level Rehberi! Clubbed to Death tarzı piyano/breakbeat, +%25 Pass XP ve 10 ekstra Matrix Pass ödülü!\n---\nDetaylar:\n• Herkese 2 günlük (48 saat) ücretsiz Matrix Teması deneme hakkı eklendi; süre bittiğinde normal temaya dönülür ve 4.500 altınla kalıcı açılabilir.\n• Matrix Temasındaki blokçu artık Neo'nun aynısı değil — zırhlı, kırmızı tarayıcı vizörlü, reaktör çekirdekli ve itici roketli SENTINEL ROBOT! Neo'nun kabanı da hakim yaka ve gümüş toka ile yenilendi.\n• Matrix Temasını açtığında Clubbed to Death esintili \"🕶️ MATRIX SENFONİ\" (karanlık piyano + yaylı + breakbeat) müziği otomatik çalar.\n• Mamure Pass altın ödülleri yeni ekonomiye senkronlandı (Sv.30 +3.000 altın) ve Matrix Teması aktifken +%25 Pass XP + 10 ekstra Matrix Pass ödülü (altın & Bullet-Time) eklendi.\n• Görevler → Kariyer ekranındaki Level kartına dokununca tüm 12 prestij rütbesi ve level ödüllerini anlatan Level Rehberi açılır.\n• Ayarlar'daki tema seçici sadeleştirildi (Gece | Gündüz | Matrix).",
   "announcement": {
     "id": "bm_poster_1798206894443",
     "title": "🏀 BasketMur",
