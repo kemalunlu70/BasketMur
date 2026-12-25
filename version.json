@@ -1,11 +1,11 @@
 {
-  "version": "7.2.3",
-  "versionCode": 30,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.3.apk",
+  "version": "7.2.4",
+  "versionCode": 31,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.2.4.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🎁 MATRIX TEMASI TAM 7 GÜN ÜCRETSİZ! Tek tıkla dene, istediğin zaman Ayarlar → Tema'dan kapat!\n• 🧥 Trinity, Morpheus, Ajan Smith + Kırmızı/Mavi Hap Topu, Zion Potası, Uçan Drone Bariyerler, Matrix Ses Efektleri & Özel Matrix Uygulama İkonu!\n• 🛡️ Tüm İndirme & Kurulum Hataları Artık Net Türkçe Açıklamalarla!\n---\nDetaylar:\n• Matrix Teması ücretsiz deneme süresi 7 güne (168 saat) çıkarıldı; güncellemeyi kuran herkese tek tıkla Matrix'i açan tanıtım penceresi ve lobide hatırlatıcı eklendi.\n• Matrix Mağazasına özel karakterler ve içerikler eklendi: Trinity (parlak siyah deri tulum), Morpheus (bordo yelek & yuvarlak gözlük), Ajan Smith (gri takım elbise & kulaklık), 💊 Kırmızı/Mavi Hap Topu, ⚡ Zion Reaktör Potası, 🤖 Zion Savunma Üssü ve ⚡ Dijital Glitch Efekti!\n• Matrix Modunda kayan bariyerler artık havada süzülen kırmızı tarayıcı gözlü uçan Sentinel Drone robotları!\n• Matrix Moduna özel siber ses efektleri (şut, file, çember, blok, Bullet-Time, buton & altın) eklendi.\n• Matrix Teması aktif edildiğinde telefonundaki BasketMur uygulama ikonu da özel neon yeşil Matrix ikonuna dönüşür.\n• Hafıza dolu, internet kesintisi, zaman aşımı, SSL/saat ve Android kurulum hatalarının tamamı anlaşılır Türkçe açıklamalarla yenilendi.",
+  "notes": "• 🛠️ MATRIX ATMA HATASI ÇÖZÜLDÜ! \"7 Gün Ücretsiz Dene\" tuşuna basınca artık oyundan atmadan anında Matrix moduna geçer!\n• 🎵 2 YENİ GERİLİMLİ MATRIX MÜZİĞİ! Clubbed to Death tadında Kırmızı Hap (Requiem) ve Ajan Takibi (Noir) — toplam 5 özel Matrix şarkısı!\n---\nDetaylar:\n• Uygulama ikonu değişimi artık oyundayken değil, uygulamadan çıkıp ana ekrana geçtiğinde sessizce gerçekleşir; böylece Matrix temasına geçerken oyundan atma sorunu tamamen ortadan kalktı.\n• Matrix Modu müzik listesine 2 yeni dramatik & gerilimli parça eklendi: 🕶️ KIRMIZI HAP (REQUIEM) ve 🕶️ AJAN TAKİBİ (NOIR).\n• Ayarlar → Müzik Değiştir butonu Matrix Modunda artık 5 özel şarkı arasında (1/5 – 5/5) kesintisiz döner.",
   "announcement": {
     "id": "bm_poster_1798206894443",
     "title": "🏀 BasketMur",
