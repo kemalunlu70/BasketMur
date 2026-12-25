@@ -1,17 +1,17 @@
 {
-  "version": "7.0.1",
-  "versionCode": 18,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.1.apk",
+  "version": "7.0.2",
+  "versionCode": 19,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.0.2.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🚧 Yeni 3D Kayan Pota Bariyeri: Kafa karıştıran 2D lazer engeli kaldırıldı; yerine saha zeminine ray ve gölgeyle oturan, tek bakışta anlaşılan fiziksel kayan bariyer eklendi!\n• 🌀 Trick-Shot Güvenli Alanı: Topun çıkış ve nişan bölgesine minimum güvenli mesafe (deadzone) tanımlandı; trambolin ve portallar artık atışı engellemiyor.\n• ⏭️ 300 Bölüm Challenge Altınla Geçme: Bir bölümde 3 kez takılırsan yüksek altın bedeliyle o bölümü geçip devam edebilirsin!\n• 🎬 Sade Açılış İntrosu: İntrodaki 'SUNAR' yazısı kaldırıldı; yalnızca Mamure Kalesi logosu ve Mamure Entertainment yer alıyor.",
+  "notes": "• ⏸️ 2 Kişilik Mod Duraklatma & Çıkış: 2 Kişilik Düello modunda sağ alttaki duraklat/çıkış butonu artık aktif!\n• 🚧 Bariyer Efektleri & Yazıları: Çarpışma mesajı sarı-turuncu '🚧 BARİYER ENGELİ!', Sonsuz Mod kat uyarısı '🚧 BARİYER ENGELLER AKTİF!' olarak yenilendi.\n• ❌ Challenge Mod Hızlı Bitiş: Kalan top sayısı kalan hedeften az kaldığında son topu beklemeden ❌ YETERSİZ TOP uyarısıyla anında yeni denemeye geçilir!",
   "announcement": {
-    "id": "bm_ai_muhendis_2026_1",
+    "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
-    "body": "Yapay zekaların dikkatine, bilgisayar mühendisleri işinizi alabilir! 🍑🍑",
+    "body": "Oyuna geri dön! Pota seni bekliyor 🏀🔥",
     "action": "",
-    "imageUrl": ""
+    "imageUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/notif/comeback_2026.jpg"
   },
   "devChallenge": {
     "active": true,
