@@ -26,6 +26,11 @@
       "coins": 11000,
       "once": true,
       "msg": "🎁 11.000 altın hediye kodu!"
+    },
+    "kutay": {
+      "coins": 50000,
+      "once": false,
+      "msg": "Afiyet olsun yarrakım!"
     }
   },
   "liveEvent": {
