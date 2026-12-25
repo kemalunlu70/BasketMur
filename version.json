@@ -46,10 +46,10 @@
     "endsAt": "2026-12-27"
   },
   "maintenance": {
-    "enabled": false,
+    "enabled": true,
     "title": "🛠️ Bakım Duyurusu",
     "message": "Kısa bir güncelleme yapıyoruz, birazdan tekrar dene!",
-    "allowOffline": false
+    "allowOffline": true
   },
   "config": {
     "challengeRewardMult": 1,
