@@ -49,7 +49,7 @@
     "enabled": true,
     "title": "🛠️ Bakım Duyurusu",
     "message": "Kısa bir güncelleme yapıyoruz, birazdan tekrar dene!",
-    "allowOffline": true
+    "allowOffline": false
   },
   "config": {
     "challengeRewardMult": 1,
