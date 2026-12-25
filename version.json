@@ -1,11 +1,11 @@
 {
-  "version": "7.1.2",
-  "versionCode": 24,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.2.apk",
+  "version": "7.1.3",
+  "versionCode": 25,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.1.3.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🏀 Pota Ekran Sınırı: Hareketli ve ışınlanan potalar üst tabelasıyla birlikte tüm ekranlarda güvenli sınırda kalır!\n• 🧍 Ferah Ana Ekran Vitrini: Oyuncu ve top sol sahada, seçili pota sağ sahada ayrıldı — artık üst üste binmiyor!\n• 🔧 Lobi Sonsuz Titreme & Takılı Alev Düzeltmesi: Maçtan ana ekrana dönüldüğünde ekran sarsıntısı ve alev efekti anında sıfırlanır!\n• ☀️ Gündüz Modu Kamera Şeridi & Kontrast: Kamera çentiği/durum çubuğu gündüz modunda otomatik açık renge geçer; görev rozetleri ve metinler netleşti!\n• ✨ Daha Ferah Lobi & Oyun İçi HUD: Kart boşlukları dengelendi, sol durum çubuğundaki metin çakışması giderildi!",
+  "notes": "• 🛡️ Siyah ekran hatası tamamen giderildi!\n• 🎯 Nişan çizgisi daha sade ve ferah oldu!\n• 📋 Güncelleme notları artık kısa ve öz!\n---\nDetaylar:\n• Android arka plandan dönüş / son uygulamalar ekranında oluşan siyah ekran hatası WebView katmanı ve yaşam döngüsü düzeltmesiyle giderildi; oyun döngüsü korumalı hale getirildi.\n• Nişan çizgisi 12 kademeli yumuşak nokta, temiz hedef halkası ve pota altından ayrılmış rüzgar göstergesiyle yenilendi.\n• Sürüm notlarına 'İlgilisine (Tüm Detaylar)' butonu eklendi.",
   "announcement": {
     "id": "bm_comeback_2026_1",
     "title": "🏀 BasketMur",
