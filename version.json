@@ -1,11 +1,11 @@
 {
-  "version": "7.3.4",
-  "versionCode": 37,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.4.apk",
+  "version": "7.4.0",
+  "versionCode": 38,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.4.0.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🌍 GERÇEK CANLI KÜRESEL LİDERLİK! Artık hesap veya GitHub yok — maç bitince rekorun otomatik küresel sıraya girer!\n• 🏆 Ana ekranda alt menüye doğrudan 🏆 Liderlik sekmesi eklendi + 🤝 Canlı Arkadaş Kodu (BM-XXXX) ile arkadaşların rekor kırdıkça listen otomatik güncellenir!\n• 👤 'Takım Adı' artık 'Kullanıcı Adı' oldu ve liderlik tablosu için zorunlu hale geldi (mevcut adın korunur)!\n---\nDetaylar:\n• 🌍 Tam Otomatik Canlı Sıralama: 5 modda (Klasik, 60 Sn, Sonsuz, Bomba, 300 Bölüm) rekorların hiçbir tuşa basmadan arka planda otomatik eşitlenir.\n• 🤝 Canlı Arkadaş Sistemi (BM-XXXX): Her oyuncuya kısa, kalıcı bir Arkadaş Kodu atanır. Arkadaşını bir kez eklediğinde onun yeni rekorları anında güncellenir.\n• 🏆 Kolay Erişim: Alt ana menüde 🏆 Liderlik butonu ve üstte 🏆 kupa pilinden tek tıkla açılır.\n• 👤 Zorunlu Kullanıcı Adı: Yeni oyuncular ve adı boş olanlar hızlıca Kullanıcı Adını seçip başlar; mevcut kullanıcı adları aynen kalır.",
+  "notes": "• 🌐 YENİ MOD: CANLI ONLINE 1v1 DÜELLO! İster Rastgele Rakip Bul, ister 4 haneli Oda Koduyla arkadaşınla anında canlı 1v1 kapış!\n• 🏆 11 Sayıya İlk Ulaşan Kazanır — Her Online 1v1 galibiyetine +300 🪙 & +1 🏆 Kupa!\n• ⚡ Ana ekrandaki hızlı mod çubuğuna doğrudan 🌐 Online 1v1 eklendi!\n---\nDetaylar:\n• 🌐 Canlı Online 1v1 Düello: Hesap veya şifre gerekmeden gerçek rakiplerle internet üzerinden sırayla atış kapışması.\n• 🏠 4 Haneli Oda Kodu & ⚡ Rastgele Eşleşme: Oda kurup 4 haneli kodu arkadaşına gönder veya Rastgele Rakip Bul ile anında eşleş.\n• 🎯 Canlı Maç HUD: Maç içinde anlık skor (SEN - RAKİP) ve sıra bilgisi canlı görünür; kazanan +300 🪙 & +1 🏆 kazanır.",
   "announcement": {
     "id": "bm_admin_1798226730598",
     "title": "🏀 BasketMur",
