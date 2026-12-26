@@ -1,11 +1,11 @@
 {
-  "version": "7.3.2",
-  "versionCode": 35,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.2.apk",
+  "version": "7.3.3",
+  "versionCode": 36,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.3.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🎵 MATRIX MÜZİK BUG'I ÇÖZÜLDÜ! Bomba veya 300 Bölüm moduna Matrix'te girip çıkınca artık Matrix müziği kesintisiz devam eder!\n• ❄️ ZION SAVUNMASI & HUD DÜZELDİ! Soldaki Ajan Smith klonu da buzla donar, üstteki alev/yazı çakışmaları giderildi!\n• 🧹 Mod listesi 14 odaklanmış modla sadeleştirildi.\n---\nDetaylar:\n• 🎵 Matrix Müzik Koruması: Matrix Teması açıkken 300 Bölüm Challenge, Bomba Challenge veya Turnuva saha müzikleri artık Matrix müziğini ezmez.\n• ❄️ Ajan Smith Klon Donma Efekti: Zion Savunması'nda Dondur (❄️) kullanılınca hem sağdaki hem soldaki klon buz efektiyle donar.\n• 🎯 Temiz Üst HUD: Üst-sol bilgi kutularına taşma sınırı ve alev çarpanı (🔥x2/⚡x3/👑x4) boşluğu eklendi.\n• 🧹 Aynısını At (MAMURE) ve 3 Sayı Yarışması modları tamamen kaldırıldı.",
+  "notes": "• 🏆 YENİ: KÜRESEL LİDERLİK TABLOSU & ARKADAŞ KIYASLAMA! Lobi üstteki 🏆 butonundan sıranı gör, rekor kartını arkadaşlarınla kapıştır!\n• 🔥⚡ 26 FİZİKLİ SAHA! Yeni Sıcak Parke (2 baskette Alev Serisi!) ve Lazer Çember (+%8 hassas isabet) fizikleri eklendi!\n• 📳 Kademeli titreşim, akıllı düşük-FPS koruması ve daha ferah lobi!\n---\nDetaylar:\n• 🏆 Küresel Liderlik & Arkadaşlar: 5 modda canlı sıralama, doğrulamalı rekor gönderimi ve internetsiz bile çalışan BMC arkadaş rekor kartı kıyaslama sistemi.\n• 🔥⚡ 26 Sahada Canlı Fizik: Sıcak Parke (Volkan/Çöl/Belgrad/Yaz/Samuray), Lazer Çember (Cyber/Arcade/Vice/Matrix/Zion) ile birlikte Düşük Yerçekimi, Buzlu Panya ve Fırtına Rüzgarı 26 sahaya yayıldı.\n• 📳 Kademeli Android Haptik: Şut, çember sekmesi, panya, Swish, Alev Serisi, blok, bomba ve Bullet-Time için ayrı titreşim desenleri.\n• ⚡ Performans & Sade Lobi: Düşük FPS algılanınca efektler otomatik yumuşar; tanıtım pencerelerine 'Bir Daha Gösterme' eklendi ve lobi bildirim şeritleri sadeleştirildi.",
   "announcement": {
     "id": "bm_admin_1798226730598",
     "title": "🏀 BasketMur",
@@ -26,11 +26,6 @@
       "coins": 11000,
       "once": true,
       "msg": "🎁 11.000 altın hediye kodu!"
-    },
-    "kutay": {
-      "coins": 50000,
-      "once": false,
-      "msg": "Afiyet olsun yarrakım!"
     }
   },
   "liveEvent": {

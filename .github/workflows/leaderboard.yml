@@ -1,0 +1,106 @@
+name: Update BasketMur Leaderboard
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  process-score:
+    if: contains(github.event.issue.labels.*.name, 'leaderboard') || startsWith(github.event.issue.title, '[Leaderboard]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate BMS1 score & update leaderboard.json
+        id: update
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = (context.payload.issue && context.payload.issue.body) || '';
+            const m = body.match(/BMS1\|([a-z]+)\|(\d+)\|(\d+)\|([^|\r\n]+)\|([A-Z0-9]{6})/);
+            if (!m) {
+              core.setOutput('status', 'invalid');
+              core.setOutput('msg', '❌ Geçerli bir `BMS1|...` doğrulama kodu bulunamadı. Lütfen oyun içindeki **📤 Rekorumu Gönder** butonunu kullanın.');
+              return;
+            }
+            const [, mode, scoreStr, lvStr, rawName, sig] = m;
+            const LIMITS = { classic: 5000, blitz: 2000, dunk: 5000, bomba: 500, challenge: 300 };
+            if (!LIMITS[mode]) {
+              core.setOutput('status', 'invalid');
+              core.setOutput('msg', '❌ Desteklenmeyen oyun modu.');
+              return;
+            }
+            const score = Math.min(LIMITS[mode], Math.max(1, parseInt(scoreStr, 10) || 0));
+            const lv = Math.min(100, Math.max(1, parseInt(lvStr, 10) || 1));
+            const name = rawName.trim().slice(0, 22);
+            const payload = `${mode}|${scoreStr}|${lvStr}|${rawName}`;
+
+            // FNV-1a checksum matching game.js fnvSig()
+            let h = 0x811c9dc5;
+            const full = 'BM733|' + payload;
+            for (let i = 0; i < full.length; i++) {
+              h ^= full.charCodeAt(i);
+              h = Math.imul(h, 0x01000193) >>> 0;
+            }
+            const expected = h.toString(36).toUpperCase().padStart(6, '0').slice(0, 6);
+            if (expected !== sig) {
+              core.setOutput('status', 'invalid');
+              core.setOutput('msg', '❌ Skor doğrulama kodu (checksum) uyuşmadı. Lütfen kodu değiştirmeden gönderin.');
+              return;
+            }
+
+            const data = JSON.parse(fs.readFileSync('leaderboard.json', 'utf8'));
+            if (!data.boards) data.boards = {};
+            if (!Array.isArray(data.boards[mode])) data.boards[mode] = [];
+            const list = data.boards[mode];
+            const idx = list.findIndex(x => (x.name || '').toLowerCase() === name.toLowerCase());
+            if (idx >= 0) {
+              if (score > (Number(list[idx].score) || 0)) {
+                list[idx].score = score;
+                list[idx].lv = Math.max(Number(list[idx].lv) || 1, lv);
+              }
+            } else {
+              list.push({ name, score, lv, team: 'BasketMur' });
+            }
+            list.sort((a, b) => (b.score - a.score) || (b.lv - a.lv));
+            data.boards[mode] = list.slice(0, 50);
+            data.updatedAt = new Date().toISOString().slice(0, 10);
+            fs.writeFileSync('leaderboard.json', JSON.stringify(data, null, 2) + '\n', 'utf8');
+
+            const rank = data.boards[mode].findIndex(x => (x.name || '').toLowerCase() === name.toLowerCase()) + 1;
+            core.setOutput('status', 'ok');
+            core.setOutput('msg', `🏆 Tebrikler **${name}**! \`${mode}\` modunda **${score}** skorun doğrulandı ve küresel liderlik tablosunda **#${rank}** sıraya eklendi!`);
+
+      - name: Commit leaderboard update
+        if: steps.update.outputs.status == 'ok'
+        run: |
+          git config user.name "BasketMur Bot"
+          git config user.email "bot@mamure.local"
+          git add leaderboard.json
+          git diff --cached --quiet || git commit -m "chore(leaderboard): update scores from issue #${{ github.event.issue.number }}"
+          git push
+
+      - name: Comment and close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: process.env.LB_MSG || 'İşlem tamamlandı.'
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            });
+        env:
+          LB_MSG: ${{ steps.update.outputs.msg }}
