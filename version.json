@@ -1,11 +1,11 @@
 {
-  "version": "7.3.1",
-  "versionCode": 34,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.1.apk",
+  "version": "7.3.2",
+  "versionCode": 35,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.2.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 📖 HER MODUN FARKI & SAHA FİZİĞİ ARTIK NET! Maç başı kısa rehber kartı (ve Mağaza etiketleri) her modun kuralını ve saha fiziğini tek bakışta anlatır!\n• 🐴 AYNISINI AT (M-A-M-U-R-E) NETLEŞTİ! Panyadan sekme dahil tüm görevlerin tarifi artık sahada canlı görünür!\n• 🤖 ZION SAVUNMASI Matrix'e özel oldu & 🧥 Neo, Trinity, Morpheus, Ajan Smith pasif güçleri arttırıldı!\n---\nDetaylar:\n• 📖 Maç Başı Mod & Saha Rehberi: 16 modun her birine girerken o modun farkı, nasıl kazanıldığı, aktif sahanın özel fiziği (Uzay yerçekimi / Buzlu panya / Fırtına rüzgarı) ve Matrix karakter pasifi tek kartta anlatılır (Ayarlar'dan yönetilebilir, Duraklat menüsünden her an açılabilir).\n• 🏷️ Mağaza Etiketleri: Hangi sahaların özel fiziğe sahip olduğu ve hangi Matrix karakterinin hangi pasifi verdiği doğrudan kartlarda görünür.\n• 🐴 Aynısını At (M-A-M-U-R-E): Kurulum kılavuzu + sahada canlı görev şeridi + neden sayılmadığına dair net geri bildirimler + daha duyarlı panya sekme algılaması.\n• 🤖 Zion Savunması: Artık sadece Matrix Temasına özel ve girişte 5 dalgalık savaş ile '🕶️ The One (Seçilmiş)' profil unvanı ödülünü açıkça anlatır.\n• 🧥 Güçlendirilen Matrix Pasifleri: Neo (10 sn Bullet-Time & +1 ücretsiz hak), Trinity (+%30 panya toleransı & +2 cam puanı), Morpheus (-%50 rüzgar & +%15 isabet), Ajan Smith (+%30 blok alanı & +45 🪙 blok bonusu).",
+  "notes": "• 🎵 MATRIX MÜZİK BUG'I ÇÖZÜLDÜ! Bomba veya 300 Bölüm moduna Matrix'te girip çıkınca artık Matrix müziği kesintisiz devam eder!\n• ❄️ ZION SAVUNMASI & HUD DÜZELDİ! Soldaki Ajan Smith klonu da buzla donar, üstteki alev/yazı çakışmaları giderildi!\n• 🧹 Mod listesi 14 odaklanmış modla sadeleştirildi.\n---\nDetaylar:\n• 🎵 Matrix Müzik Koruması: Matrix Teması açıkken 300 Bölüm Challenge, Bomba Challenge veya Turnuva saha müzikleri artık Matrix müziğini ezmez.\n• ❄️ Ajan Smith Klon Donma Efekti: Zion Savunması'nda Dondur (❄️) kullanılınca hem sağdaki hem soldaki klon buz efektiyle donar.\n• 🎯 Temiz Üst HUD: Üst-sol bilgi kutularına taşma sınırı ve alev çarpanı (🔥x2/⚡x3/👑x4) boşluğu eklendi.\n• 🧹 Aynısını At (MAMURE) ve 3 Sayı Yarışması modları tamamen kaldırıldı.",
   "announcement": {
     "id": "bm_admin_1798226730598",
     "title": "🏀 BasketMur",
