@@ -1,11 +1,11 @@
 {
-  "version": "7.3.3",
-  "versionCode": 36,
-  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.3.apk",
+  "version": "7.3.4",
+  "versionCode": 37,
+  "apkUrl": "https://raw.githubusercontent.com/kemalunlu70/BasketMur/main/releases/BasketMur_v7.3.4.apk",
   "htmlUrl": "https://github.com/kemalunlu70/BasketMur",
   "minVersionCode": 16,
   "forceUpdate": false,
-  "notes": "• 🏆 YENİ: KÜRESEL LİDERLİK TABLOSU & ARKADAŞ KIYASLAMA! Lobi üstteki 🏆 butonundan sıranı gör, rekor kartını arkadaşlarınla kapıştır!\n• 🔥⚡ 26 FİZİKLİ SAHA! Yeni Sıcak Parke (2 baskette Alev Serisi!) ve Lazer Çember (+%8 hassas isabet) fizikleri eklendi!\n• 📳 Kademeli titreşim, akıllı düşük-FPS koruması ve daha ferah lobi!\n---\nDetaylar:\n• 🏆 Küresel Liderlik & Arkadaşlar: 5 modda canlı sıralama, doğrulamalı rekor gönderimi ve internetsiz bile çalışan BMC arkadaş rekor kartı kıyaslama sistemi.\n• 🔥⚡ 26 Sahada Canlı Fizik: Sıcak Parke (Volkan/Çöl/Belgrad/Yaz/Samuray), Lazer Çember (Cyber/Arcade/Vice/Matrix/Zion) ile birlikte Düşük Yerçekimi, Buzlu Panya ve Fırtına Rüzgarı 26 sahaya yayıldı.\n• 📳 Kademeli Android Haptik: Şut, çember sekmesi, panya, Swish, Alev Serisi, blok, bomba ve Bullet-Time için ayrı titreşim desenleri.\n• ⚡ Performans & Sade Lobi: Düşük FPS algılanınca efektler otomatik yumuşar; tanıtım pencerelerine 'Bir Daha Gösterme' eklendi ve lobi bildirim şeritleri sadeleştirildi.",
+  "notes": "• 🌍 GERÇEK CANLI KÜRESEL LİDERLİK! Artık hesap veya GitHub yok — maç bitince rekorun otomatik küresel sıraya girer!\n• 🏆 Ana ekranda alt menüye doğrudan 🏆 Liderlik sekmesi eklendi + 🤝 Canlı Arkadaş Kodu (BM-XXXX) ile arkadaşların rekor kırdıkça listen otomatik güncellenir!\n• 👤 'Takım Adı' artık 'Kullanıcı Adı' oldu ve liderlik tablosu için zorunlu hale geldi (mevcut adın korunur)!\n---\nDetaylar:\n• 🌍 Tam Otomatik Canlı Sıralama: 5 modda (Klasik, 60 Sn, Sonsuz, Bomba, 300 Bölüm) rekorların hiçbir tuşa basmadan arka planda otomatik eşitlenir.\n• 🤝 Canlı Arkadaş Sistemi (BM-XXXX): Her oyuncuya kısa, kalıcı bir Arkadaş Kodu atanır. Arkadaşını bir kez eklediğinde onun yeni rekorları anında güncellenir.\n• 🏆 Kolay Erişim: Alt ana menüde 🏆 Liderlik butonu ve üstte 🏆 kupa pilinden tek tıkla açılır.\n• 👤 Zorunlu Kullanıcı Adı: Yeni oyuncular ve adı boş olanlar hızlıca Kullanıcı Adını seçip başlar; mevcut kullanıcı adları aynen kalır.",
   "announcement": {
     "id": "bm_admin_1798226730598",
     "title": "🏀 BasketMur",
