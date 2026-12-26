@@ -3,19 +3,50 @@
   "updatedAt": "2026-12-26",
   "boards": {
     "classic": [
-      { "name": "Mamure (Kemal)", "score": 45, "lv": 35, "team": "Anamur Basket" }
+      {
+        "name": "ANAMUR SK",
+        "score": 60,
+        "lv": 11,
+        "team": "BasketMur"
+      },
+      {
+        "name": "Mamure (Kemal)",
+        "score": 45,
+        "lv": 35,
+        "team": "Anamur Basket"
+      }
     ],
     "blitz": [
-      { "name": "Mamure (Kemal)", "score": 34, "lv": 35, "team": "Anamur Basket" }
+      {
+        "name": "Mamure (Kemal)",
+        "score": 34,
+        "lv": 35,
+        "team": "Anamur Basket"
+      }
     ],
     "dunk": [
-      { "name": "Mamure (Kemal)", "score": 38, "lv": 35, "team": "Anamur Basket" }
+      {
+        "name": "Mamure (Kemal)",
+        "score": 38,
+        "lv": 35,
+        "team": "Anamur Basket"
+      }
     ],
     "bomba": [
-      { "name": "Mamure (Kemal)", "score": 12, "lv": 35, "team": "Anamur Basket" }
+      {
+        "name": "Mamure (Kemal)",
+        "score": 12,
+        "lv": 35,
+        "team": "Anamur Basket"
+      }
     ],
     "challenge": [
-      { "name": "Mamure (Kemal)", "score": 60, "lv": 35, "team": "Anamur Basket" }
+      {
+        "name": "Mamure (Kemal)",
+        "score": 60,
+        "lv": 35,
+        "team": "Anamur Basket"
+      }
     ]
   }
 }
